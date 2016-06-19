@@ -53,21 +53,37 @@ o	Create an attribute and getter and setter method for celsius,
 
 Please submit all of the following to the Assignments tab in NetBeans.  Compress ALL of the following items into one zip file and submit it.
 •	This completed grade sheet.
+
 •	Both NetBeans projects.  It will probably be easiest to zip each project separately, and then place both projects into the large file that you will submit.
+
 •	Complete the grading sheet below.  Enter the number of points you believe you have earned out of 10.  Give yourself more than five if you put forth some effort.  Give yourself five points if you did not attempt the item.  If you assign more than five points, but you did not attempt the item, I will change the grade to 0 points.
+
 •	All four classes compile 10 points _____________
+
 •	The main class for the loan calcualtor is named CalculatorRunner.  The other class is named LoanCalculator.  The main class for the converter is named ConverterRunner, and the other class is named Converter. 10 points ________
+
 •	All required methods are present 10 points _____________ 
+
 •	All required variables (instance fields) are present 10 points ____________
+
 •	Variables have appropriate type 10 points ___________
+
 •	Methods have appropriate modifiers 10 points _________
+
 •	Proper use of curly braces and parenthesis 10 points ____________
+
 •	Source code in good form 10 points ________
+
 •	Source code is thoroughly commented 10 points _________
+
 •	LoanCalculator classes are in a package named ‘calculator’, and Converter classes are in a package named ‘converter’ 10 points __________
+
 •	In on time, by due date: _____________
+
 o	Each day late is a 10% penalty.  Any project more than four days late is an automatic “F”.
-Important Dates
+
+### Important Dates
+
 The last time to ask a question and receive an answer before the due date is the soft deadline at 9:00 PM.  After that point, I will answer questions on a best-efforts basis, but I cannot guarantee that you will have an answer before the due date.  
 There is a 10% penalty for each 24 hour period for projects that are late for any reason.  The late penalty period starts at 9:01 PM on the due date.
 See the Blackboard Calendar for soft and hard deadline dates.
